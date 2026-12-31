@@ -26,6 +26,10 @@ Sirf usi aik source video ko download karta hai (projects/<naam>/src.mp4).
 import os as _o, sys as _s; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '..'))
 import argparse, asyncio, glob, json, os, re, shutil, subprocess, sys
 
+for _st in (sys.stdout, sys.stderr):          # Windows: emoji print par crash na ho
+    if hasattr(_st, 'reconfigure'):
+        _st.reconfigure(encoding='utf-8', errors='replace')
+
 TOOLS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 ROOT = os.path.abspath(os.path.join(TOOLS, '..'))
 FONTS = os.path.join(ROOT, 'assets', 'fonts')
@@ -40,12 +44,17 @@ SWEAR = [(r'mother\s*fuck', 'motherf*ck'), (r'fuck', 'f*ck'), (r'shit', 'sh*t'),
          (r'asshole', 'assh*le'), (r'bastard', 'b*stard')]
 
 
+def ff_path(p):
+    """ffmpeg filter ke andar path (Windows ka C:\\ escape)."""
+    return p.replace('\\', '/').replace(':', r'\:')
+
+
 def die(m):
     sys.exit('❌ ' + m)
 
 
 def run(cmd, quiet=True):
-    r = subprocess.run(cmd, capture_output=quiet, text=True)
+    r = subprocess.run(cmd, capture_output=quiet, text=True, encoding='utf-8', errors='replace')
     if r.returncode != 0:
         die('ffmpeg/yt-dlp fail:\n' + ' '.join(map(str, cmd))[:400] + '\n' + (r.stderr or '')[-1500:])
     return r
@@ -79,7 +88,7 @@ def load_template(tid):
     for d in sorted(glob.glob(os.path.join(ROOT, 'templates', (tid or 'W01') + '*'))):
         f = os.path.join(d, 'template.json')
         if os.path.exists(f):
-            return json.load(open(f))
+            return json.load(open(f, encoding='utf-8'))
     return {}
 
 
@@ -121,7 +130,7 @@ def main():
     ap.add_argument('edit')
     ap.add_argument('--preview', action='store_true', help='540p, tez')
     a = ap.parse_args()
-    E = json.load(open(a.edit))
+    E = json.load(open(a.edit, encoding='utf-8'))
     P = os.path.dirname(os.path.abspath(a.edit))
     W, H = (1080, 1920) if E.get('format') == '9:16' else (1920, 1080)
     if a.preview:
@@ -192,7 +201,7 @@ def main():
             tf = os.path.join(work, f'card{len(clips)}.txt')
             open(tf, 'w', encoding='utf-8').write(text)
             fs = int(H * size) if not vert else int(W * 0.09)
-            filt = (f"drawtext=fontfile='{os.path.join(FONTS, font)}':textfile='{tf}':fontcolor=white:fontsize={fs}:"
+            filt = (f"drawtext=fontfile='{ff_path(os.path.join(FONTS, font))}':textfile='{ff_path(tf)}':fontcolor=white:fontsize={fs}:"
                     f"x=(w-tw)/2:y=(h-th)/2:line_spacing=10")
         run(['ffmpeg', '-y', '-f', 'lavfi', '-i', vf, '-f', 'lavfi', '-i', f'anullsrc=r=48000:cl=stereo', '-t', str(secs),
              '-vf', filt] + enc + [f])
@@ -230,7 +239,7 @@ def main():
 
     # 3. concat
     lst = os.path.join(work, 'list.txt')
-    open(lst, 'w').write(''.join(f"file '{c}'\n" for c in clips))
+    open(lst, 'w', encoding='utf-8').write(''.join(f"file '{c}'\n" for c in clips))
     body = os.path.join(work, 'body.mp4')
     run(['ffmpeg', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', body])
 
@@ -374,7 +383,7 @@ def main():
         k_in += 1
     achain.append(f"{''.join(mix)}amix=inputs={len(mix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]")
     graph = os.path.join(work, 'graph.txt')
-    open(graph, 'w').write(';\n'.join(vchain + achain))
+    open(graph, 'w', encoding='utf-8').write(';\n'.join(vchain + achain))
     out = os.path.join(P, f"final_{lang}{'_preview' if a.preview else ''}{'_shorts' if vert else ''}.mp4")
     vv = re.search(r'version n?(\d+)', subprocess.run(['ffmpeg', '-version'], capture_output=True, text=True).stdout)
     fc = ['-/filter_complex', graph] if (vv and int(vv.group(1)) >= 7) else ['-filter_complex_script', graph]  # ffmpeg 7+ naya option

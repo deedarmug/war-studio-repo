@@ -2,6 +2,9 @@
 """War Studio: PC check.  python3 CHECK-MY-PC.py [--fix]   (Windows: py CHECK-MY-PC.py --fix)
 Zaroori: ffmpeg, yt-dlp, edge-tts (free awaaz), faster-whisper (soldiers ki baat), pillow (flags)."""
 import importlib, platform, shutil, subprocess, sys
+for _st in (sys.stdout, sys.stderr):          # Windows: emoji print par crash na ho
+    if hasattr(_st, 'reconfigure'):
+        _st.reconfigure(encoding='utf-8', errors='replace')
 FIX = '--fix' in sys.argv
 PIP = {'yt_dlp': 'yt-dlp', 'edge_tts': 'edge-tts', 'faster_whisper': 'faster-whisper', 'PIL': 'pillow'}
 bad = []
