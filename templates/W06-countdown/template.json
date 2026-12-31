@@ -1,0 +1,90 @@
+{
+ "name": "Top-N Countdown",
+ "from": "Sinyor ('20 Most Brutal Tank Duels' 2.3M, 'Top 20 Tank Over Mine' 1.8M)",
+ "about": "10/20 clips ki ranking. POV clips + thoda drone context. Har clip se pehle number card.",
+ "length_min": [
+  15,
+  20
+ ],
+ "cut_sec": [
+  2,
+  4
+ ],
+ "intro": {
+  "type": "fast_montage",
+  "secs": 8
+ },
+ "narration": {
+  "voice": "energetic AI",
+  "density": "40%"
+ },
+ "original_audio": {
+  "keep": true,
+  "duck_under_vo": 0.2
+ },
+ "music": {
+  "type": "tense trailer",
+  "volume": 0.1
+ },
+ "subtitles": {
+  "for": "original speech",
+  "font": "bold",
+  "size": 46,
+  "color": "FFFFFF",
+  "box": null,
+  "stroke": 4,
+  "y": 0.86,
+  "case": "upper"
+ },
+ "flags": {
+  "shape": "rect",
+  "size": 54,
+  "labels": true
+ },
+ "marks": [
+  "number_card",
+  "circle_zoom"
+ ],
+ "brand_chip": {
+  "pos": "tr",
+  "text": "LOGO"
+ },
+ "number_card": {
+  "font": "anton",
+  "size": 200,
+  "color": "FFFFFF",
+  "accent": "E10600",
+  "secs": 1.2
+ },
+ "grade": {
+  "saturation": 1.15,
+  "contrast": 1.1
+ },
+ "censor": "blur",
+ "outro": "#1 + subscribe",
+ "highlight_open": {
+  "secs": [
+   20,
+   30
+  ],
+  "clips": [
+   8,
+   10
+  ],
+  "pick": "Isi video ke sabse intense 2-5s moments: pehla contact, grenade/blast, starred gaali wali chillahat, wounded scream, surrender plea, close call. Order: chhota → sabse bada; climax ka result mat dikhao (tease).",
+  "subs": "Speaker ke aage flag (🇺🇦/🇷🇺), bold white, gaali stars ke saath (F*CK, SH*T, B*TCH, MOTHERF*CKER) — beep nahi, audio rehne do (ya halka duck)",
+  "sample_sub": "WHAT THE F*CK WAS THAT?!",
+  "sample_flag": "ru",
+  "sfx": "har cut par impact hit / whoosh, last clip par bass drop",
+  "music": "rising tension + bass hits",
+  "narration": "1 hook question over the last 5s: 'So how did it come to this?'",
+  "end": "glitch -> '#10' number card",
+  "from": "War Vault 2.7M (44s), Sinyor 7.2M (30s montage + logo), Eye on the Line (quote card + 20s)"
+ },
+ "length_presets": {
+  "10": "Top 7",
+  "15": "Top 10",
+  "20": "Top 15 / Top 20"
+ },
+ "commentary_ratio": "40%"
+}

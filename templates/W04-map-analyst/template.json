@@ -1,0 +1,76 @@
+{
+ "name": "Map Analyst (faceless Cappy)",
+ "from": "Cappy Army (5.2M Bradley) / Combat Veteran News",
+ "about": "Tactical analysis: map + arrows + pins, phir footage. Cappy face-cam use karta hai - hamara faceless version: map-first, sirf voice.",
+ "length_min": [
+  18,
+  25
+ ],
+ "cut_sec": [
+  3,
+  6
+ ],
+ "intro": {
+  "type": "hook_line_over_footage",
+  "text": "Today we're analyzing some of the worst combat footage ever captured",
+  "secs": 5
+ },
+ "narration": {
+  "voice": "serious analytical (ex-infantry tone)",
+  "tense": "present",
+  "person": "'we can see'",
+  "density": "60-70%"
+ },
+ "original_audio": {
+  "keep": true,
+  "duck_under_vo": 0.12
+ },
+ "music": {
+  "type": "low documentary",
+  "volume": 0.08
+ },
+ "subtitles": null,
+ "flags": {
+  "shape": "rect",
+  "size": 48,
+  "tracked": true,
+  "labels": true
+ },
+ "marks": [
+  "map_arrows",
+  "dashed_circle",
+  "zoom_punch_in",
+  "pip_on_map"
+ ],
+ "brand_chip": null,
+ "grade": {
+  "saturation": 1.0
+ },
+ "censor": "blur",
+ "outro": "bigger-picture line (territory/ISW) + next video",
+ "highlight_open": {
+  "secs": [
+   15,
+   25
+  ],
+  "clips": [
+   4,
+   6
+  ],
+  "pick": "Isi video ke sabse intense 2-5s moments: pehla contact, grenade/blast, starred gaali wali chillahat, wounded scream, surrender plea, close call. Order: chhota → sabse bada; climax ka result mat dikhao (tease).",
+  "subs": "Speaker ke aage flag (🇺🇦/🇷🇺), bold white, gaali stars ke saath (F*CK, SH*T, B*TCH, MOTHERF*CKER) — beep nahi, audio rehne do (ya halka duck)",
+  "sample_sub": "I'VE F*CKING TOLD YOU, GET DOWN!",
+  "sample_flag": "ru",
+  "sfx": "har cut par impact hit / whoosh, last clip par bass drop",
+  "music": "rising tension + bass hits",
+  "narration": "Hook line: 'Today we're analyzing some of the worst combat footage ever captured.'",
+  "end": "hook line -> 3D map zoom-in with pins/arrows",
+  "from": "War Vault 2.7M (44s), Sinyor 7.2M (30s montage + logo), Eye on the Line (quote card + 20s)"
+ },
+ "length_presets": {
+  "10": "Sirf ek operation: cold open 25s + setup 30s + main action. Breakdown/aftermath chhota.",
+  "15": "10 wala + map/plan intro (60-90s) + 2-3 freeze-breakdown pauses (WHY) + aftermath 2 min.",
+  "20": "15 wala + doosra operation/same unit ka next day (W03 style) ya lamba aftermath (evac, prisoners, resupply) + end recap of best moments."
+ },
+ "commentary_ratio": "55-65%"
+}

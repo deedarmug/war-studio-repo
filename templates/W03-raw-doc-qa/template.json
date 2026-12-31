@@ -1,0 +1,92 @@
+{
+ "name": "Raw Doc + Viewer Questions",
+ "from": "San English (1.3M) / SAN Tactical / Jupiter Intel",
+ "about": "'Documentary' framing, NO music (realism), date+time banner, narrator viewer se sawaal karta hai, episode cliffhanger se doosra operation.",
+ "length_min": [
+  16,
+  26
+ ],
+ "cut_sec": [
+  2,
+  4
+ ],
+ "intro": {
+  "type": "date_time_banner",
+  "text": "MAY 5, 2023",
+  "sub": "10:15",
+  "bg": "000000",
+  "font": "bebas",
+  "secs": 2
+ },
+ "narration": {
+  "voice": "authoritative AI",
+  "tense": "present",
+  "person": "'our men'",
+  "density": "30%",
+  "hooks": [
+   "Let's see what happens in the coming minutes",
+   "What do you think?",
+   "Don't turn off the video"
+  ]
+ },
+ "original_audio": {
+  "keep": true,
+  "duck_under_vo": 0.25
+ },
+ "music": null,
+ "subtitles": {
+  "for": "original speech",
+  "font": "sans",
+  "size": 44,
+  "color": "FFFFFF",
+  "box": null,
+  "stroke": 3,
+  "y": 0.86,
+  "case": "sentence"
+ },
+ "flags": {
+  "shape": "circle",
+  "size": 60,
+  "tracked": false,
+  "labels": false
+ },
+ "marks": [
+  "red_target_circle",
+  "circular_pip_zoom"
+ ],
+ "brand_chip": {
+  "pos": "tl",
+  "text": "LOGO"
+ },
+ "grade": {
+  "saturation": 0.9,
+  "contrast": 1.05
+ },
+ "censor": "red silhouette sirf thumbnail par",
+ "outro": "cliffhanger -> doosra operation",
+ "highlight_open": {
+  "secs": [
+   15,
+   25
+  ],
+  "clips": [
+   4,
+   6
+  ],
+  "pick": "Isi video ke sabse intense 2-5s moments: pehla contact, grenade/blast, starred gaali wali chillahat, wounded scream, surrender plea, close call. Order: chhota → sabse bada; climax ka result mat dikhao (tease).",
+  "subs": "Speaker ke aage flag (🇺🇦/🇷🇺), bold white, gaali stars ke saath (F*CK, SH*T, B*TCH, MOTHERF*CKER) — beep nahi, audio rehne do (ya halka duck)",
+  "sample_sub": "SH*T! THEY'RE IN THE TREELINE!",
+  "sample_flag": "ua",
+  "sfx": "har cut par impact hit / whoosh, last clip par bass drop",
+  "music": "none (San English style) — sirf original audio + impacts",
+  "narration": "none — date banner se narration shuru",
+  "end": "cut -> DATE + TIME banner 'May 5th, 2023 · 10:15 AM' (music nahi)",
+  "from": "War Vault 2.7M (44s), Sinyor 7.2M (30s montage + logo), Eye on the Line (quote card + 20s)"
+ },
+ "length_presets": {
+  "10": "Sirf ek operation: cold open 25s + setup 30s + main action. Breakdown/aftermath chhota.",
+  "15": "10 wala + map/plan intro (60-90s) + 2-3 freeze-breakdown pauses (WHY) + aftermath 2 min.",
+  "20": "15 wala + doosra operation/same unit ka next day (W03 style) ya lamba aftermath (evac, prisoners, resupply) + end recap of best moments."
+ },
+ "commentary_ratio": "~30%"
+}

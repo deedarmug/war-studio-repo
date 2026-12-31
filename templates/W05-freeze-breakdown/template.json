@@ -1,0 +1,81 @@
+{
+ "name": "Freeze-Frame Tactical Breakdown",
+ "from": "Instruktor Schastlivy (2.7M) / Oleg Reacts (2M) / Combat Veteran News",
+ "about": "Reaction format ka faceless version: footage chalti hai, important moment par FREEZE + telestrator lines/circles + narrator explain, phir resume.",
+ "length_min": [
+  20,
+  35
+ ],
+ "cut_sec": [
+  5,
+  15
+ ],
+ "intro": {
+  "type": "hook_clip_then_title",
+  "secs": 6
+ },
+ "narration": {
+  "voice": "instructor, conversational",
+  "tense": "present",
+  "person": "first ('look here')",
+  "density": "50%"
+ },
+ "original_audio": {
+  "keep": true,
+  "duck_under_vo": 0.15
+ },
+ "music": null,
+ "subtitles": {
+  "for": "original speech",
+  "font": "sans",
+  "size": 42,
+  "color": "FFFFFF",
+  "box": "000000",
+  "box_alpha": 0.6,
+  "y": 0.9,
+  "case": "sentence"
+ },
+ "flags": {
+  "shape": "circle",
+  "size": 50
+ },
+ "marks": [
+  "freeze_frame",
+  "telestrator_lines",
+  "circle_zoom"
+ ],
+ "brand_chip": {
+  "pos": "tl",
+  "text": "LOGO"
+ },
+ "grade": {
+  "saturation": 1.0
+ },
+ "censor": "blur",
+ "outro": "lessons learned list",
+ "highlight_open": {
+  "secs": [
+   20,
+   30
+  ],
+  "clips": [
+   5,
+   7
+  ],
+  "pick": "Isi video ke sabse intense 2-5s moments: pehla contact, grenade/blast, starred gaali wali chillahat, wounded scream, surrender plea, close call. Order: chhota → sabse bada; climax ka result mat dikhao (tease).",
+  "subs": "Speaker ke aage flag (🇺🇦/🇷🇺), bold white, gaali stars ke saath (F*CK, SH*T, B*TCH, MOTHERF*CKER) — beep nahi, audio rehne do (ya halka duck)",
+  "sample_sub": "I'VE F*CKING TOLD YOU, GET DOWN!",
+  "sample_flag": "ru",
+  "sfx": "har cut par impact hit / whoosh, last clip par bass drop",
+  "music": "rising tension + bass hits",
+  "narration": "1 hook question over the last 5s: 'So how did it come to this?'",
+  "end": "freeze on the mistake frame + 'WATCH THIS' -> rewind effect",
+  "from": "War Vault 2.7M (44s), Sinyor 7.2M (30s montage + logo), Eye on the Line (quote card + 20s)"
+ },
+ "length_presets": {
+  "10": "Sirf ek operation: cold open 25s + setup 30s + main action. Breakdown/aftermath chhota.",
+  "15": "10 wala + map/plan intro (60-90s) + 2-3 freeze-breakdown pauses (WHY) + aftermath 2 min.",
+  "20": "15 wala + doosra operation/same unit ka next day (W03 style) ya lamba aftermath (evac, prisoners, resupply) + end recap of best moments."
+ },
+ "commentary_ratio": "50-60%"
+}
